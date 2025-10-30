@@ -1,0 +1,3 @@
+python voice_chatbot.py --test
+
+# type this and used in test mode to run this program.
